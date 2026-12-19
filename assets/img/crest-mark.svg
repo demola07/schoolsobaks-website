@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1312 1199" role="img" aria-label="School Sobaks mark">
+  <defs>
+    <path id="shield" d="M105 40 H1208 C1175 140 1140 240 1145 330 C1150 480 1240 640 1245 800 C1250 920 1100 1050 790 1100 C720 1115 680 1140 655 1182 C630 1140 590 1115 520 1100 C210 1050 60 920 65 800 C70 640 160 480 166 330 C171 240 137 140 105 40 Z"/>
+    <clipPath id="clip"><use href="#shield"/></clipPath>
+  </defs>
+  <use href="#shield" fill="#050203"/>
+  <g clip-path="url(#clip)" fill="none">
+    <use href="#shield" stroke="#c4675c" stroke-width="90"/>
+    <use href="#shield" stroke="#050203" stroke-width="44"/>
+    <use href="#shield" stroke="#b8445f" stroke-width="200"/>
+    <use href="#shield" stroke="#050203" stroke-width="166"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="660" text-anchor="middle" stroke-linejoin="round" paint-order="stroke">
+    <text x="470" y="760" fill="#fec706">S</text>
+    <text x="850" y="960" fill="#f4f1e7" stroke="#b8445f" stroke-width="22">S</text>
+  </g>
+</svg>
