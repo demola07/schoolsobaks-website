@@ -51,7 +51,7 @@ Get parents' consent before publishing photos of children.
 - `assets/img/crest.png` (and `crest-mark.svg`, `favicon.png`, `apple-touch-icon.png`)
   — the redrawn crest (raster). Swap in the designer's vector files when ready. Master copies are in
   `../docs/logo/`.
-- `info@schoolsobaks.com` — placeholder email (footer and contact page).
+- School email: `schoolsobaks@gmail.com` (footer and contact page).
 - Office hours on `contact.html` — placeholder (Mon–Fri, 8am–4pm).
 - Social links in the footer point to `#` until the handles are created.
 - Map on `contact.html` — currently centred on Mowe-Ofada Road; replace the `src` with the
