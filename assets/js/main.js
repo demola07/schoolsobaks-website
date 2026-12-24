@@ -1,6 +1,6 @@
 // School Sobaks Int'l College — site behaviour (no dependencies)
 (function () {
-  var WHATSAPP = "2348033760870"; // school WhatsApp number in international format
+  var WHATSAPP = "2349098370512"; // school WhatsApp number in international format
 
   // Mobile navigation
   var toggle = document.querySelector(".nav-toggle");

@@ -289,3 +289,23 @@ form.enquiry { background: var(--white); border: 1px solid var(--line); border-r
 .video.wide video { aspect-ratio: 16 / 9; }
 .video figcaption { padding: 14px 18px; font-weight: 600; font-size: 0.95rem; color: var(--navy); }
 @media (max-width: 760px) { .videos { grid-template-columns: 1fr; } .video:not(.wide) video { max-height: 70vh; } }
+
+/* Director Academics profile */
+.director.top { align-items: start; }
+.director-side { display: grid; gap: 14px; }
+.director-stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.director-stats li { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.director-stats b { display: block; font-family: var(--serif); font-size: 1.8rem; color: var(--indigo); line-height: 1; margin-bottom: 4px; }
+.director-stats span { font-size: 0.8rem; line-height: 1.35; color: var(--muted); display: block; }
+.lead { font-family: var(--serif); font-size: 1.3rem; line-height: 1.45; color: var(--navy); }
+.director-cards { margin-top: 56px; }
+.director-cards h3 { margin: 0 0 8px; font-size: 1.1rem; }
+.dir-creds { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
+.dir-creds li { position: relative; padding-left: 16px; font-size: 0.92rem; font-weight: 600; color: var(--navy); }
+.dir-creds li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+.director-motto { margin: 48px auto 0; max-width: 32ch; text-align: center; font-family: var(--serif); font-style: italic; font-size: 1.55rem; line-height: 1.35; color: var(--navy); }
+.director-motto::before, .director-motto::after { content: ""; display: block; width: 56px; height: 3px; margin: 0 auto 18px; background: var(--gold); border-radius: 2px; }
+.director-motto::after { margin: 18px auto 0; }
+.director-tags { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.director-tags li { background: var(--sky); color: var(--navy); border-radius: 999px; padding: 6px 14px; font-size: 0.85rem; font-weight: 600; }
+@media (max-width: 760px) { .director-side { max-width: 320px; } .director-side .photo { max-width: none; } .lead { font-size: 1.15rem; } .director-motto { font-size: 1.3rem; } }
